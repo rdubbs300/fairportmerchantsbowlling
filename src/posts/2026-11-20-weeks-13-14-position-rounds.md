@@ -3,7 +3,7 @@ title: Weeks 13 and 14 are position rounds
 date: 2026-11-20
 category: Announcement
 summary: December 3 and December 10 are position rounds. Substitutes must already have 3 games this season, and no pre-bowls are allowed.
-pinned: true
+pinned: false
 ---
 The last two weeks of the first half are **position rounds**: week 13 on **Thursday, December 3** and week 14 on **Thursday, December 10**. Matchups are set by the standings, 1 v 2, 3 v 4 and so on down the sheet. There is no bowling on Thanksgiving, November 26.
 
