@@ -118,7 +118,27 @@ function teamPicker(cur){
 function viewBowlers(){
   return `<h2 class="sec">Bowlers <small>${D.bowlers.length} who have bowled or are on a roster</small></h2>
   ${bowlerPicker(null)}
-  <p class="note">Regular bowlers are listed under their team; substitutes are at the bottom.</p>`;
+  <p class="note">Choose a bowler for game-by-game detail. Regular bowlers are listed under their team; substitutes are at the bottom.</p>
+  <h2 class="sec">Average list <small>regular bowlers through week ${M.week}, high to low</small></h2>
+  <div id="avglist"></div>
+  <p class="note">Average is total pins divided by games (blind scores left out). Match points are individual points won this season. Substitutes aren't listed.</p>`;
+}
+function drawAvgList(){
+  const list = D.bowlers.filter(b => b.gms > 0 && b.rt)
+    .sort((a,b) => (b.pins/b.gms - a.pins/a.gms) || (b.gms - a.gms) || a.n.localeCompare(b.n));
+  let rank = 0, prev = null;
+  const rows = list.map((b,i) => {
+    const av = b.pins / b.gms, key = av.toFixed(2);
+    if (key !== prev){ rank = i + 1; prev = key; }
+    const team = `<a class="tl" href="#team-${b.rt}">${esc(tn(b.rt))}</a>`;
+    return `<tr class="${rank===1?'lead1':''}"><td class="pos">${rank}</td>
+      <td class="team">${blink(b.n)}<br><span class="small">${team}</span></td>
+      <td class="n"><b>${av.toFixed(2)}</b></td><td class="n">${comma(b.pins)}</td><td class="n">${b.gms}</td>
+      <td class="n">${b.hg}</td><td class="n">${b.hs}</td><td class="n">${pt(b.pts)}</td></tr>`;
+  }).join('');
+  $('#avglist').innerHTML = `<div class="card flush"><div class="scroll"><table>
+    <thead><tr><th class="n">#</th><th>Name</th><th class="n">Average</th><th class="n">Total pins</th><th class="n">Games</th><th class="n">High game</th><th class="n">High series</th><th class="n">Match pts</th></tr></thead>
+    <tbody>${rows}</tbody></table></div></div>`;
 }
 function bowlerPage(b){
   const real = []; b.w.forEach(e => e.g.forEach((g,i) => { if (g!=null && !e.b[i]) real.push(g); }));
@@ -361,6 +381,7 @@ function show(tab, html){
 function wire(tab){
   if (tab === 'standings'){ drawLeaders('week'); document.querySelectorAll('#lbseg button').forEach(b => b.onclick = () => drawLeaders(b.dataset.k)); }
   if (tab === 'schedule'){ drawSchedule(); $('#myteam').onchange = drawSchedule; }
+  if (tab === 'bowlers') drawAvgList();
 }
 function route(){
   const h = (location.hash || '').replace(/^#/, '');
