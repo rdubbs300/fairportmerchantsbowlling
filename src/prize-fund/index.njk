@@ -16,6 +16,20 @@ summary: The 2026-27 Fairport Merchants prize fund — team standings, high game
   <div class="tile"><div class="k">Every team</div><div class="v">{{ money(P.team_standings.places | last) }}+</div><div class="s">per half, 22nd place</div></div>
 </div>
 
+{% for Hf in P.halves %}
+<h2 class="sec">{{ Hf.title }} <small>{{ Hf.weeks }} · {{ money(Hf.total) }}</small></h2>
+<p class="muted small" style="margin:-4px 0 8px">{{ Hf.final }} · Half champion: <b>{{ Hf.champion }}</b></p>
+<div class="card flush"><div class="scroll"><table>
+  <thead><tr><th>Place</th><th>Team</th><th class="n">Won</th><th class="n">Lost</th><th class="n">Prize</th><th class="n">Per bowler</th></tr></thead>
+  <tbody>
+  {% for r in Hf.rows %}<tr class="{% if loop.first %}lead1{% endif %}"><td class="pos">{{ ordn(r.pos) }}</td><td class="team">{{ r.team }}</td><td class="n">{{ r.won }}</td><td class="n">{{ r.lost }}</td><td class="n"><b>{{ money(r.prize) }}</b></td><td class="n">${{ (r.prize / 4) | money2 }}</td></tr>
+  {% endfor %}
+  </tbody>
+  <tfoot><tr><td colspan="4"><b>Total</b></td><td class="n"><b>{{ money(Hf.total) }}</b></td><td></td></tr></tfoot>
+</table></div></div>
+<p class="note">{{ Hf.note }}</p>
+{% endfor %}
+
 <div class="prize-grid">
   <div>
     <h2 class="sec">Team standings <small>paid each half</small></h2>

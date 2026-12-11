@@ -208,5 +208,171 @@
     "Scratch 300 games share a $150 pool: it is divided evenly among every 300 bowled in league play this season.",
     "The week 29 No Tap has its own prizes; the two teams bowling the championship match don't take part in it.",
     "The prize fund is based on a 50/50 collection of $3,000. If the 50/50 comes in short of $3,000, prizes will be adjusted to cover the difference. Anything over $3,000 is raffled off to 50/50 participants on the last night, as in years past."
+  ],
+  "halves": [
+    {
+      "title": "First half results",
+      "weeks": "Weeks 1–14",
+      "final": "Final standings after week 14 (Dec 10, 2026)",
+      "champion": "Hambones",
+      "rows": [
+        {
+          "pos": 1,
+          "team": "Hambones",
+          "won": 368.0,
+          "lost": 192.0,
+          "prize": 900
+        },
+        {
+          "pos": 2,
+          "team": "Nacho Average Ballers",
+          "won": 333.5,
+          "lost": 226.5,
+          "prize": 800
+        },
+        {
+          "pos": 3,
+          "team": "Most Tremendous Friends",
+          "won": 333.0,
+          "lost": 227.0,
+          "prize": 720
+        },
+        {
+          "pos": 4,
+          "team": "3 Men & a Moose",
+          "won": 311.5,
+          "lost": 248.5,
+          "prize": 680
+        },
+        {
+          "pos": 5,
+          "team": "The Borkening",
+          "won": 309.5,
+          "lost": 250.5,
+          "prize": 660
+        },
+        {
+          "pos": 6,
+          "team": "PRIIIMETIME!",
+          "won": 307.0,
+          "lost": 253.0,
+          "prize": 640
+        },
+        {
+          "pos": 7,
+          "team": "Here For Beer",
+          "won": 294.5,
+          "lost": 265.5,
+          "prize": 620
+        },
+        {
+          "pos": 8,
+          "team": "We Can Do It !!!!",
+          "won": 290.0,
+          "lost": 270.0,
+          "prize": 600
+        },
+        {
+          "pos": 9,
+          "team": "Doug David",
+          "won": 289.0,
+          "lost": 271.0,
+          "prize": 580
+        },
+        {
+          "pos": 10,
+          "team": "Gang of Four",
+          "won": 287.5,
+          "lost": 272.5,
+          "prize": 570
+        },
+        {
+          "pos": 11,
+          "team": "Van Bortel Subaru",
+          "won": 287.5,
+          "lost": 272.5,
+          "prize": 550
+        },
+        {
+          "pos": 12,
+          "team": "Accordion Music",
+          "won": 281.5,
+          "lost": 278.5,
+          "prize": 530
+        },
+        {
+          "pos": 13,
+          "team": "The Hit Sheds",
+          "won": 277.0,
+          "lost": 283.0,
+          "prize": 510
+        },
+        {
+          "pos": 14,
+          "team": "Throwing Rocks",
+          "won": 275.0,
+          "lost": 285.0,
+          "prize": 500
+        },
+        {
+          "pos": 15,
+          "team": "999'rs",
+          "won": 273.5,
+          "lost": 286.5,
+          "prize": 490
+        },
+        {
+          "pos": 16,
+          "team": "Tankin' Over",
+          "won": 259.0,
+          "lost": 301.0,
+          "prize": 480
+        },
+        {
+          "pos": 17,
+          "team": "Wild Turkeys",
+          "won": 247.0,
+          "lost": 313.0,
+          "prize": 470
+        },
+        {
+          "pos": 18,
+          "team": "GET HUNGRY",
+          "won": 244.0,
+          "lost": 316.0,
+          "prize": 460
+        },
+        {
+          "pos": 19,
+          "team": "Save Thyself",
+          "won": 243.5,
+          "lost": 316.5,
+          "prize": 450
+        },
+        {
+          "pos": 20,
+          "team": "Juevos Grande",
+          "won": 231.0,
+          "lost": 329.0,
+          "prize": 440
+        },
+        {
+          "pos": 21,
+          "team": "Fairport Village Inn",
+          "won": 221.5,
+          "lost": 338.5,
+          "prize": 430
+        },
+        {
+          "pos": 22,
+          "team": "Howard and Ford",
+          "won": 195.0,
+          "lost": 365.0,
+          "prize": 420
+        }
+      ],
+      "total": 12500,
+      "note": "Team standings prizes only. High game and series awards and the season-end awards are paid at the end of the season."
+    }
   ]
 }

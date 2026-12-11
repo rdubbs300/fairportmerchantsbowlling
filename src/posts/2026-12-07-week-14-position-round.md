@@ -3,7 +3,7 @@ title: Week 14 is a position round — last night of the first half
 date: 2026-12-07
 category: Announcement
 summary: December 10 is the second of two position rounds. Substitutes must already have 3 games this season, and no pre-bowls are allowed.
-pinned: true
+pinned: false
 ---
 Weeks 13 and 14 are the two **position rounds** that close out the first half. Week 13 is in the books; week 14 is **Thursday, December 10**. Matchups are set by the standings after week 13: 1 v 2, 3 v 4 and so on down the sheet.
 
