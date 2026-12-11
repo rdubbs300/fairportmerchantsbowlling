@@ -22,7 +22,7 @@ summary: The 2026-27 Fairport Merchants prize fund — team standings, high game
 <div class="card flush"><div class="scroll"><table>
   <thead><tr><th>Place</th><th>Team</th><th class="n">Won</th><th class="n">Lost</th><th class="n">Prize</th><th class="n">Per bowler</th></tr></thead>
   <tbody>
-  {% for r in Hf.rows %}<tr class="{% if loop.first %}lead1{% endif %}"><td class="pos">{{ ordn(r.pos) }}</td><td class="team">{{ r.team }}</td><td class="n">{{ r.won }}</td><td class="n">{{ r.lost }}</td><td class="n"><b>{{ money(r.prize) }}</b></td><td class="n">${{ (r.prize / 4) | money2 }}</td></tr>
+  {% for r in Hf.rows %}<tr class="{% if loop.first %}lead1{% endif %}"><td class="pos">{% if r.tie %}T-{% endif %}{{ ordn(r.pos) }}</td><td class="team">{{ r.team }}</td><td class="n">{{ r.won }}</td><td class="n">{{ r.lost }}</td><td class="n"><b>{{ money(r.prize) }}</b></td><td class="n">${{ (r.prize / 4) | money2 }}</td></tr>
   {% endfor %}
   </tbody>
   <tfoot><tr><td colspan="4"><b>Total</b></td><td class="n"><b>{{ money(Hf.total) }}</b></td><td></td></tr></tfoot>

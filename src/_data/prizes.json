@@ -284,14 +284,16 @@
           "team": "Gang of Four",
           "won": 287.5,
           "lost": 272.5,
-          "prize": 570
+          "prize": 560,
+          "tie": true
         },
         {
-          "pos": 11,
+          "pos": 10,
           "team": "Van Bortel Subaru",
           "won": 287.5,
           "lost": 272.5,
-          "prize": 550
+          "prize": 560,
+          "tie": true
         },
         {
           "pos": 12,
@@ -372,7 +374,7 @@
         }
       ],
       "total": 12500,
-      "note": "Team standings prizes only. High game and series awards and the season-end awards are paid at the end of the season."
+      "note": "Team standings prizes only. Teams tied on points share the prize money for the places they tie for. High game and series awards and the season-end awards are paid at the end of the season."
     }
   ]
 }
